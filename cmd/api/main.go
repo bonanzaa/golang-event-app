@@ -6,9 +6,19 @@ import (
 	"rest-api-gin/internal/database"
 	"rest-api-gin/internal/env"
 
+	_ "rest-api-gin/docs"
+
 	_ "github.com/joho/godotenv/autoload" // Automatically loads environment variables
 	_ "github.com/mattn/go-sqlite3"
 )
+
+// @title Go Gin REST API
+// @version 1.0
+// @description A rest API in GO using Gin Framework
+// @securityDefinitions.apikey BearerAuth
+// @in header
+// @name Authorization
+// @description Enter your bearer token in te format **Bearer &lt;token&gt;**
 
 type application struct {
 	port      int
