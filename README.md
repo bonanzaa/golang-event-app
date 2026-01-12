@@ -7,7 +7,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/bonanzaa/golang-event-app">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+    <img src="images/plush.jpg" alt="Logo" width="180" height="180">
   </a>
 
 <h3 align="center">Event Management Backend</h3>
@@ -46,10 +46,7 @@
       </ul>
     </li>
     <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#license">License</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
 
@@ -58,9 +55,14 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
-
-A simple backend for an arbitrary Event organization/management system.
+<p align="center">
+<a href="https://example.com">
+  <img src="images/gin.png" alt="Product screenshot" width="300">
+</a>
+</p>
+<p align="center">
+First BE experience with Golang.
+</p>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -68,9 +70,9 @@ A simple backend for an arbitrary Event organization/management system.
 
 ### Built With
 
-* [![Go][go.dev]][Go]
-* [![SQLite][sqlite.org]][SQLite-url]
-* [![Swagger][swagger.io]][Swagger-url]
+* [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+* [![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org)
+* [![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)](https://swagger.io)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -120,54 +122,16 @@ This is an example of how to list things you need to use the software and how to
 
 Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
 
-_For more examples, please refer to the [Documentation](https://example.com)_
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ROADMAP -->
-## Roadmap
-
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-    - [ ] Nested Feature
-
-See the [open issues](https://github.com/bonanzaa/golang-event-app/issues) for a full list of proposed features (and known issues).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- LICENSE -->
-## License
-
-Distributed under the project_license. See `LICENSE.txt` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 
 
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
-
-Project Link: [https://github.com/bonanzaa/golang-event-app](https://github.com/bonanzaa/golang-event-app)
+Don't
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* []()
-* []()
-* []()
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
