@@ -8,7 +8,7 @@
 <h3 align="center">Event Management Backend</h3>
 
   <p align="center">
-    A simple backend REST functionality using Gin to run the sever
+    A simple backend REST API using Gin
     <br />
   </p>
 </div>
