@@ -15,14 +15,6 @@
   <p align="center">
     A simple backend REST functionality using Gin to run the sever
     <br />
-    <!-- <a href="https://github.com/bonanzaa/golang-event-app"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/bonanzaa/golang-event-app">View Demo</a>
-    &middot;
-    <a href="https://github.com/bonanzaa/golang-event-app/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
-    &middot;
-    <a href="https://github.com/bonanzaa/golang-event-app/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a> -->
   </p>
 </div>
 
@@ -63,6 +55,10 @@
 <p align="center">
 First BE experience with Golang.
 </p>
+
+Even has working Swagger:
+<img width="1499" height="769" alt="image" src="https://github.com/user-attachments/assets/96ca34f6-d399-4a86-848c-d45c9280537d" />
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
