@@ -1,8 +1,3 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a id="readme-top"></a>
-
-
-
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
@@ -63,11 +58,11 @@ First BE experience with Golang. A rudimentary event management application runn
 * Environment variable auto-loading
 </p>
 
-Even has working Swagger:
 <img width="1499" height="769" alt="image" src="https://github.com/user-attachments/assets/96ca34f6-d399-4a86-848c-d45c9280537d" />
+<img width="1020" height="411" alt="image" src="https://github.com/user-attachments/assets/d04d5b8e-edbe-46fc-9d21-9f09a5830a28" />
 
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="center"> Requests made through curl: </p>
+<img width="1359" height="516" alt="image" src="https://github.com/user-attachments/assets/58591b8b-10ef-4c73-bf31-e8cdd505505c" />
 
 
 
@@ -76,9 +71,6 @@ Even has working Swagger:
 * [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 * [![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org)
 * [![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)](https://swagger.io)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 
 
 <!-- GETTING STARTED -->
@@ -119,26 +111,10 @@ TBD
    git remote -v # confirm the changes
    ``` -->
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
 <!-- USAGE EXAMPLES -->
 ## Usage
 
 TBD
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-<!-- CONTACT -->
-## Contact
-
-Don't
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
 
 
 <!-- MARKDOWN LINKS & IMAGES -->
