@@ -6,7 +6,7 @@ import (
 	"rest-api-gin/internal/database"
 	"rest-api-gin/internal/env"
 
-	//"github.com/joho/godotenv" // Automatically loads environment variables
+	_ "github.com/joho/godotenv/autoload" // Automatically loads environment variables
 	_ "github.com/mattn/go-sqlite3"
 )
 
