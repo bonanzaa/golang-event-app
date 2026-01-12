@@ -68,7 +68,7 @@ A simple backend for an arbitrary Event organization/management system.
 
 ### Built With
 
-* [![GO][go.dev]][Go-url]
+* [![Go][go.dev]][Go]
 * [![SQLite][sqlite.org]][SQLite-url]
 * [![Swagger][swagger.io]][Swagger-url]
 
@@ -188,6 +188,6 @@ Project Link: [https://github.com/bonanzaa/golang-event-app](https://github.com/
 [product-screenshot]: images/gin.png
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
 
-[SQLite-url]: https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white
-[Swagger-url]: https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white
-[Go-url]: https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white
+![SQLite-url](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Swagger-url](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+[![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white)](#)
